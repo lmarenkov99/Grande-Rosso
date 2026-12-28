@@ -80,7 +80,7 @@ switch ($piece[0]) {
 $msg2b24 = '';
 
 require_once 'bx.php';
-$bx24 = new Bx24('14', 'gik-kazan.bitrix24.ru', 'q25a3zhyhucc67as');
+$bx24 = new Bx24('14', 'gik-kazan.bitrix24.ru', 'gi1kji0s8mjizert');
 
 $queryData = array(
     'fields' => array(
